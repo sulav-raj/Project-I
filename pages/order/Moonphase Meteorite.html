@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="shortcut icon" type="x-icon" href="/images/CVLogo.png">
+  <title>Order Page</title>
+  <style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background-color: #03224b;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+
+    .order-container {
+      max-width: 450px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 30px 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #cb9523;
+      margin-bottom: 25px;
+    }
+
+    form label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    input[readonly] {
+      background-color: #f1f1f1;
+      color: #555;
+      font-weight: bold;
+    }
+
+    .btn {
+      background-color: #03224b;
+      color: white;
+      padding: 10px 18px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #C1924F;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="order-container">
+    <h2>Order Your Watch</h2>
+    <form>
+      <label for="product">Watch Selected</label>
+      <input type="text" id="product" value="Moonphase Meteorite" readonly />
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" value="1" min="1" />
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your full name" />
+
+      <label for="address">Shipping Address</label>
+      <input type="text" id="address" placeholder="Enter your address" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <div class="btn-container">
+        <button type="submit" class="btn">Place Order</button>
+        <button type="button" class="btn" onclick="alert('Added to Cart!')">Add to Cart</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

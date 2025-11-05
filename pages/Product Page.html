@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore premium watch brands including Rolex, Omega, Seiko, Patek Philippe, Richard Mille, and Bell & Ross. Find the perfect luxury timepiece at Luminox Luxury.">
+    <meta name="keywords" content="Luxury Watches, Rolex, Omega, Seiko, Patek Philippe, Richard Mille, Bell & Ross, Watch Collections, Sophisticated Design, Timeless Elegance">
+    <meta name="author" content="Yunisha Basnet">
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" type="x-icon" href="../images/CVLogo.png">
+    <link rel="stylesheet" href="../CSS/styles2.css">
+    <title>ChronoVault | Products</title>
+    <style>
+        /* h1 heading design */
+        h1 {
+            text-align: center;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-weight: bold;
+        }
+
+        /* Header image style */
+        .header-image img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .container {
+        display: flex;/* Enables flexbox layout */
+        justify-content: space-between; /* Distributes items with equal space between them; no space at the edges */
+        gap: 10px;/* Add space between items */
+        margin: 20px 50px; /* Add space above and below the gallery by 20px and on either side by 50px */
+        }   
+
+        /* Watch cards */
+        .watch {
+          position: relative;
+          overflow: hidden;
+          border-radius: 10px;
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+          
+        }
+
+
+        /* Image inside watch cards */
+        .watch img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;/* fill its container while maintaining its aspect ratio*/
+            transition: transform 0.4s ease;/* Smooth scaling effect on hover */
+        }
+        .watch img:hover{
+          transform: scale(1.1);
+
+        }
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 15px;
+  max-width: 800px;
+  width: 90%;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  animation: popin 0.4s ease;
+}
+
+.modal-content img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.modal-details {
+  flex: 1;
+  min-width: 200px;
+}
+
+.modal-details button {
+  background-color: #cb9523;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-details button:hover {
+  background-color: #a97c1d;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@keyframes popin {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="../images/CV.png" alt="Company's logo">
+        </div>
+        <nav class="nav-links" style="font-size: 150%;">
+            <a href="../mainIndex.html">Home</a>
+            <a href="./Product Page.html">Products</a>
+            <a href="./Blog Page.html">Blog</a>
+            <a href="./About Us Page.html">About Us</a>
+        </nav>
+    </header>  
+
+    <!-- Banner -->
+    <div class="header-image">
+        <img src="../images/vault1.png" alt="banner">
+    </div>
+
+    <!-- Heading -->
+    <h1>Exclusive Luxury Brands</h1>
+
+    <!-- Container for brand -->
+    <!-- Container for watch brands with hover popups -->
+<div class="container">
+  <a href="#" class="watch">
+    <img src="../images/omega.jpg" alt="Omega">
+  </a>
+  <a href="#" class="watch">
+    <img src="../images/rolex.jpg" alt="Rolex">
+  </a>
+  <a href="#" class="watch">
+    <img src="../images/richardmilliee.jpg" alt="Richard Mille">
+  </a>
+</div>
+
+<div class="container">
+  <a href="#" class="watch">
+    <img src="../images/seiko.jpg" alt="Seiko">
+  </a>
+  <a href="#" class="watch">
+    <img src="../images/patek phillipe.jpeg" alt="Patek Philippe">
+  </a>
+  <a href="#" class="watch">
+    <img src="../images/bell&ross.webp" alt="Bell & Ross">
+  </a>
+</div>
+
+    <footer class="footer">
+        <!--for the logo part of footer-->
+        <div class="logo">
+            <img src="../images/CV.png" alt="logo">
+        </div> 
+
+        <!--for the Legal Notice part of footer-->
+        <div>
+            <p style="color: #cb9523;">Legal Notice</p><br>
+            <a href="/terms">Terms of Use</a><br>
+            <a href="/privacy">Privacy Notice</a><br>
+            <a href="/cookies">Cookies</a>
+        </div> 
+
+        <!--for the Media part of footer-->
+        <div>
+            <p style="color: #cb9523;">Media</p><br>
+            <a href="/wallpapers">Wallpapers</a><br>
+            <a href="/brochures">Brochures</a><br>
+            <a href="/guides">User Guides</a>
+        </div>
+
+        <!--for the Services part of footer-->
+        <div>
+            <p style="color: #cb9523;">Services</p><br>
+            <a href="/faq">FAQ</a><br>
+            <a href="/report">File a Report</a>
+        </div>
+        <script>
+            const sectionsToAlert = document.querySelectorAll(
+                'footer div:nth-child(2) a, footer div:nth-child(3) a, footer div:nth-child(4) a'
+            );
+        sectionsToAlert.forEach(link => {
+        link.addEventListener('click', event => {
+        event.preventDefault(); 
+        alert('This feature will be available soon.');
+        });
+        });
+        </script>
+
+        <!--for the our socials part of footer-->
+        <div>
+            <p style="color: #cb9523;">Our Socials</p>
+            <a href="https://facebook.com" target="_blank"><img src="../images/facebook.png" alt="Facebook" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://twitter.com" target="_blank"><img src="../images/twitter.png" alt="Twitter" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://instagram.com" target="_blank"><img src="../images/instagram.png" alt="Instagram" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://youtube.com" target="_blank"><img src="../images/youtube.png" alt="YouTube" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://pinterest.com" target="_blank"><img src="../images/pinterest.png" alt="Threads" style="max-width: 30px;"></a>
+        </div>
+    </footer>
+
+    <!-- POPUP MODAL -->
+<div id="popupModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <img id="popupImage" src="" alt="Watch">
+    <div class="modal-details">
+      <h3 id="popupTitle">Watch Name</h3>
+      <p id="popupDesc">Description here...</p>
+      <p id="popupPrice"><strong>Price:</strong> $0.00</p>
+      <button id="popupLink">View Details</button>
+    </div>
+  </div>
+</div>
+
+
+    <script>
+  const watches = document.querySelectorAll(".watch img");
+  const modal = document.getElementById("popupModal");
+  const popupImage = document.getElementById("popupImage");
+  const popupTitle = document.getElementById("popupTitle");
+  const popupDesc = document.getElementById("popupDesc");
+  const popupPrice = document.getElementById("popupPrice");
+  const popupLink = document.getElementById("popupLink");
+  const closeBtn = document.querySelector(".close-btn");
+
+  const watchData = {
+  "Omega": {
+    desc: "Omega timepieces are known for their Swiss excellence and deep connection with space exploration and James Bond. This luxury brand delivers high-precision engineering and elegant aesthetics. Whether you prefer classic or sporty, Omega always radiates confidence.",
+    price: "$5,200 - $97,000",
+    link: "omega.html"
+  },
+  "Rolex": {
+    desc: "Rolex stands as a symbol of status, legacy, and precision. Trusted by explorers, athletes, and leaders alike, Rolex combines cutting-edge innovations with timeless design. Every model is a masterpiece of strength, durability, and prestige.",
+    price: "$9,800 - $85,327",
+    link: "rolex.html"
+  },
+  "Richard Mille": {
+    desc: "Richard Mille watches are the pinnacle of futuristic luxury. Built with aerospace-grade materials and shock-resistant engineering, each piece blends high fashion with technical perfection. Designed for the bold, worn by legends.",
+    price: "$180,000 -$888,900",
+    link: "richardmillie.html"
+  },
+  "Seiko": {
+    desc: "Seiko delivers reliable innovation at an accessible price. With a legacy of Japanese craftsmanship, Seiko watches range from sleek dress styles to sporty automatics. It’s the perfect blend of tradition, affordability, and functionality.",
+    price: "$450 - $290,240",
+    link: "seiko.html"
+  },
+  "Patek Philippe": {
+    desc: "Patek Philippe watches are heirlooms crafted for generations. Revered for their complexity and artistry, these timepieces embody true horological prestige. Each watch takes months to assemble — a reflection of timeless elegance.",
+    price: "$25,000 - $789,450",
+    link: "patekphillipe.html"
+  },
+  "Bell & Ross": {
+    desc: "Inspired by aviation and military specifications, Bell & Ross watches are made for professionals who demand precision. Their bold, square designs are both functional and iconic. Ideal for extreme conditions and modern aesthetics.",
+    price: "$2,300 - $789,450",
+    link: "bell&ross.html"
+  }
+};
+
+
+  watches.forEach(img => {
+    img.addEventListener("click", () => {
+      const brand = img.alt.trim();
+      const data = watchData[brand];
+      popupImage.src = img.src;
+      popupTitle.innerText = brand;
+      popupDesc.innerText = data.desc;
+      popupPrice.innerHTML = `<strong>Price:</strong> ${data.price}`;
+      popupLink.onclick = () => window.location.href = data.link;
+      modal.style.display = "flex";
+    });
+  });
+
+  closeBtn.onclick = () => modal.style.display = "none";
+  window.onclick = e => {
+    if (e.target == modal) modal.style.display = "none";
+  };
+</script>
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+/* for the content box and the line at both sides*/
+.line-and-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 20px 0;
+    color: #cb9523;
+}
+.line-and-content::before,
+.line-and-content::after {
+    content: '';
+    flex-grow: 1;
+    height: 3px;
+    background-color: #03224b;
+    margin: 0px;
+}
+
+.line-and-content span {
+    padding: 5px 20px;
+    font-weight: bold;
+    border: none;
+    background-color: #03224b;
+    text-align: center;
+}
+
+/* The is for featured products*/
+            .product-list {
+                display: flex;
+                gap: 20px;
+                margin-left: 15px;
+            }
+
+            /*The blue boxes that contains our featured product*/
+            .product {
+                position: relative;
+                text-align: center;
+                background: #03224b;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.562);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                width: calc(25% - 20px);
+                box-sizing: border-box;
+                color: white;
+            }
+
+            /*For the hovering effect of the box*/
+            .product:hover {
+                transform: scale(1.05);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            }
+
+            /*for the images to be used in the featured product*/
+            .product img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+                margin: 0 auto 10px;
+            }
+
+            /*for the name of the watch or model name*/
+           .product-title {
+                position: relative;
+                margin-bottom: 15px;
+            }
+
+            /*for the line thing to appear after the name of the watch*/
+            .product-title::after {
+                content: '';
+                display: block;
+                width: 75%;
+                height: 3px;
+                background-color: #cb9523;
+                margin: 5px auto 0;
+                color: white;
+            }
+
+            /*for offers of valentine
+            #banner {
+                background-image: url(./images/valentine\ theme.png); 
+                width: 100%;
+                height: 400px;
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;/*this makes background fixes so that we can have parallox scrolling effect*/
+                /*display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-end; 
+                padding-right: 20px; 
+            }*/
+
+            /*for the transparent box to have some content*/
+            .content-box {
+                background-color: rgba(0, 0, 0, 0.671); 
+                padding: 20px 20px;
+                border-radius: 10px;
+                text-align: center; 
+                width: 60%; 
+                max-width: none; 
+                box-sizing: border-box; 
+                margin-right: 25px;
+            }
+/*for MORE WITH LUMINOX LUXURY PART*/
+            .container-1, .container-2 {
+                display: flex;
+                margin-bottom: 20px;
+            }
+             
+            /*for the boxes that contains additional info or overview of the other pages*/
+            .item {
+                background-color: #03224b;
+                border-radius: 15px;
+                padding: 20px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                text-align: center;
+                margin: 10px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                flex: 1;
+            }
+            
+            /*to have the image size align according to need*/
+            .item-2 img,.item-3 img {
+                border-radius: 10px;
+                margin-bottom: 10px;
+                object-fit: cover;
+                width: auto;
+                height: 300px;
+                align-items: center;
+            }
+            
+            /*for the buttons to be used in more section*/
+            .item button {
+                margin-top: 10px;
+                padding: 10px 20px;
+                background-color: #cb9523;
+                color: white;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+                align-items: center;
+                width: fit-content;
+            }
+            
+            /*the button to have hover effect*/
+            .item button:hover {
+                background-color: #c4ac78;
+            }
+
+            /*making so these item occupy 2/3 of the screen*/
+            .item-1, .item-4 {
+                display: flex;
+                flex-direction: row; 
+                align-items: center;
+                text-align: left;
+                flex:2;
+            }
+            
+            .item-1 img, .item-4 img { 
+                border-radius: 10px;
+                margin-bottom: 10px;
+                object-fit: cover;
+                width: 90%; 
+                height: auto;
+            }
+            
+            .item-1 div, .item-4 div {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                max-width: 50%;
+                align-items: center;
+                text-align: center;
+                margin-left: 20px;
+            }
+            
+            .item-1 h2, .item-1 p, .item-1 button,
+            .item-2 h2, .item-2 p, .item-2 button, 
+            .item-3 h2, .item-3 p, .item-3 button, 
+            .item-4 h2, .item-4 p, .item-4 button {
+                margin: 10px 0;
+                text-align: center;
+            }
+            
+            
+            .item-2, .item-3 {
+                display: flex;
+                flex-direction: column;
+                justify-content: center; 
+                align-items: center;
+                text-align: center;
+            }
+
+            /*partner*/
+            .image-container {
+                display: flex;
+                justify-content: space-around;
+                align-items: center; 
+            }
+
+            .image-container img {
+                width: 150px; 
+                height: auto; 
+                max-width: 100%; 
+            }
+
+/*font's formatting*/
+@font-face {
+    font-family: "Stylish";
+    src: url(../fonts/Celina\ Diary\ -\ Personal\ Use.otf) format('truetype');
+}
+
+@font-face {
+    font-family: "valentine";
+    src: url(../fonts/AnandaBlackPersonalUseRegular-rg9Rx.ttf) format('truetype');
+}
+
+/*button's formatting*/
+button{
+    font-size: 12.8px;
+    font-weight: 700;
+    outline: none;
+    border: none;
+    background-color: black;
+    color: aliceblue;
+    padding: 13px 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+button:hover{
+ background-color: gray;
+}
+
+
+    /* Footer */
+
+    .footer {
+        background-color: #03224b;
+        color: #CCCCCC;
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+        height: 100 px;
+    }
+    .footer div {
+        flex: 1;
+        text-align: center;
+        border-right: 1px solid #cb9523;
+    }
+    .footer div:last-child {
+        border-right: none;
+    }
+    .footer .logo img {
+        width: 130px;
+        height: auto;
+        max-width: 100%;
+        
+    }
+    .footer a {
+        color: #CCCCCC;
+        text-decoration: none;
+    }
+    .footer a:hover {
+        text-decoration: underline;
+        color: rgb(82, 255, 246);
+    }

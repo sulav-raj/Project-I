@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Luminox Luxury, our story, team members, and share your feedback through our interactive form. Discover timeless elegance with us.">
+    <meta name="keywords" content="About Luminox Luxury, Team Members, Feedback Form, Company Overview, Timeless Elegance, Luxury Watches">
+    <meta name="author" content="Pratikshya Shrestha">
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" type="x-icon" href="../images/CVLogo.png">
+    <!-- Sets the title of the webpage -->
+    <title>ChronoVault | About Us</title>
+    <!-- Links to external CSS file for styling -->
+    <link rel="stylesheet" href="../CSS/styles2.css" />
+     <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+</head>
+<body>
+     <!-- Header -->
+     <header class="header">
+      <div class="logo">
+          <img src="../images/CV.png" alt="Clover's logo">
+      </div>
+      <nav class="nav-links" style="font-size: 150%">
+          <a href="../mainIndex.html">Home</a>
+          <a href="./Product Page.html">Products</a>
+          <a href="./Blog Page.html">Blog</a>
+          <a href="./About Us Page.html">About Us</a>
+      </nav>
+  </header>
+
+    <!-- Image Slider: Displays rotating images -->
+    <div class="container">
+        <div class="slider">
+            <div class="slides" id="slides">
+                <div class="slide"><img src="../images/img1.jpg" alt="Image 1"></div>
+                <div class="slide"><img src="../images/img2.jpg" alt="Image 2"></div>
+                <div class="slide"><img src="../images/img3.jpg" alt="Image 3"></div>
+            </div>
+            <!-- Navigation buttons for slider -->
+            <button class="prev" id="prev">&#10094;</button>
+            <button class="next" id="next">&#10095;</button>
+            <!-- Slider indicators for current image -->
+            <div class="indicators" id="indicators">
+                <div class="indicator active" data-index="0"></div>
+                <div class="indicator" data-index="1"></div>
+                <div class="indicator" data-index="2"></div>
+            </div>
+        </div>
+
+        <!-- Feedback Form: Collects user feedback -->
+        <div class="feedback-form-container">
+            <h1>Feedback</h1>
+            <form action="#" method="POST">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" placeholder="Enter your first name">
+
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" placeholder="Enter your last name">
+
+                 <label for="date">Date of Birth</label>
+                 <input type="text" id="datepicker" placeholder="Enter your date of birth">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Description Section: About the company -->
+    <div class="responsive-container-block bigContainer">
+        <div class="responsive-container-block Container">
+            <div class="imgContainer">
+              <!--Background Image SVG-->
+                <img class="blueDots" src="../images/bg_img2.svg">
+                <img class="redDots" src="../images/bg_img.svg">
+                <div><img src="../images/CVLogo.png" alt="Logo"></div>
+            </div>
+            <div class="responsive-container-block textSide">
+                <p class="text-blk heading">About Us</p>
+                <p class="text-blk subHeading">At ChronoVault, we don’t just sell watches—we offer pieces of art that embody prestige, precision, and unparalleled style. Our commitment to customer satisfaction ensures that every interaction is tailored to meet your unique preferences and needs. Discover the perfect companion for your journey, and let us help you make every moment extraordinary.</p>
+            </div>
+           
+        </div>
+    </div>
+
+    
+    <!-- Team Section: Displays team members -->
+    <div class="team-section">
+        <h1>Our Creative Team Members</h1>
+        <div class="team-container">
+            <a style="text-decoration: none; color: black;" href="./member1.html">
+                <div class="team-card">
+                    <img src="../images/anubhavv.png" alt="Anubhav">
+                    <h3>Anubhav Dahal</h3>
+                    <h4>Team Member</h4>
+                </div>
+            </a>
+            <a style="text-decoration: none; color: black;" href="./member2.html">
+                <div class="team-card">
+                    <img src="../images/krish.png" alt="">
+                    <h3>Krish Shrestha</h3>
+                    <h4>Team Member</h4>
+                </div>
+            </a>
+            <a style="text-decoration: none; color: black;"href="./member5.html">
+                <div class="team-card">
+                    <img src="../images/sulav.png" alt="">
+                    <h3>Sulav Raj Shrestha</h3>
+                    <h4>Team Member</h4>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!-- Footer: Contains additional links and social media -->  
+     <footer class="footer">
+      <!--for the logo part of footer-->
+      <div class="logo">
+          <img src="../images/CV.png" alt="logo">
+      </div> 
+
+      <!--for the Legal Notice part of footer-->
+      <div>
+          <p style="color: #cb9523;">Legal Notice</p><br>
+          <a href="/terms">Terms of Use</a><br>
+          <a href="/privacy">Privacy Notice</a><br>
+          <a href="/cookies">Cookies</a>
+      </div> 
+
+      <!--for the Media part of footer-->
+      <div>
+          <p style="color: #cb9523;">Media</p><br>
+          <a href="/wallpapers">Wallpapers</a><br>
+          <a href="/brochures">Brochures</a><br>
+          <a href="/guides">User Guides</a>
+      </div>
+
+      <!--for the Services part of footer-->
+      <div>
+          <p style="color: #cb9523;">Services</p><br>
+          <a href="/faq">FAQ</a><br>
+          <a href="/report">File a Report</a>
+      </div>
+
+      <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif; /* Sets a default font for the website */
+      }
+
+      /* Description Section */
+      .text-blk {
+        margin: 0; /* Removes default margin */
+        line-height: 25px; /* Sets line height for better readability */
+      }
+
+      .responsive-container-block {
+        min-height: 75px; /* Minimum height of the container */
+        width: 100%; /* Full width */
+        padding: 10px; /* Adds inner spacing */
+        display: flex; /* Uses flexbox layout */
+        flex-wrap: wrap; /* Allows wrapping of child elements */
+        margin: 0 auto; /* Centers the container */
+      }
+
+      .responsive-container-block.bigContainer {
+        padding: 0 50px; /* Adds horizontal padding */
+        margin: 50px 0; /* Adds vertical margin */
+      }
+
+
+      .imgContainer {
+        position: relative; /* Ensures child elements can be positioned relative to this container */
+        width: 48%; /* Sets width of the container */
+      }
+
+      .responsive-container-block.textSide {
+        width: 45%; /* Allocates 45% width for the text section */
+      }
+
+      /* Text Styling */
+      .text-blk.heading {
+        font-size: 36px; /* Font size for headings */
+        line-height: 40px; /* Line spacing */
+        font-weight: 700; /* Bold text */
+        margin-bottom: 20px; /* Adds space below the heading */
+      }
+
+      .text-blk.subHeading {
+        font-size: 18px; /* Font size for subheadings */
+        line-height: 26px; /* Line spacing */
+        margin-bottom: 20px; /* Adds space below the subheading */
+      }
+
+      /* Image Slider */
+      .container {
+        margin-top: 0px; /* Removes top margin */
+        margin-left: 20px; /* Adds left margin */
+        display: flex; /* Aligns items in a row */
+        flex-direction: row; /* Ensures horizontal alignment */
+        align-items: center; /* Centers items vertically */
+        gap: 30px; /* Space between items */
+      }
+
+      .slider {
+        position: relative; /* Positions child elements relative to this container */
+        max-width: 60%; /* Sets maximum width for the slider */
+        overflow: hidden; /* Hides overflow content */
+        border-radius: 10px; /* Rounds the corners of the slider */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+      }
+
+      .slides {
+        display: flex; /* Aligns slides in a row */
+        transition: transform 0.5s ease-in-out; /* Smooth slide transition */
+        width: 100%; /* Ensures all slides take up full width */
+      }
+
+      .slide {
+        min-width: 100%; /* Each slide takes full width */
+        height: 510px; /* Fixed height for slides */
+      }
+
+      .slide img {
+        width: 100%; /* Image width matches the slide width */
+        height: 100%; /* Image height matches the slide height */
+        object-fit: cover; /* Ensures images cover the slide area */
+      }
+
+      .prev, .next {
+        position: absolute; /* Positions buttons relative to the slider */
+        top: 50%; /* Centers buttons vertically */
+        transform: translateY(-50%); /* Corrects centering offset */
+        background-color: rgba(0, 0, 0, 0.5); /* Adds a semi-transparent background */
+        color: white; /* Button text color */
+        border: none; /* Removes border */
+        padding: 10px; /* Adds padding inside buttons */
+        cursor: pointer; /* Indicates buttons are clickable */
+        border-radius: 50%; /* Makes buttons circular */
+        font-size: 18px; /* Font size for button text */
+      }
+
+      .prev {
+        left: 10px; /* Positions the "previous" button to the left */
+      }
+
+      .next {
+        right: 10px; /* Positions the "next" button to the right */
+      }
+
+      .indicators {
+        position: absolute; /* Positions indicators within the slider */
+        bottom: 15px; /* Positions indicators at the bottom */
+        left: 50%; /* Centers indicators horizontally */
+        transform: translateX(-50%); /* Corrects centering offset */
+        display: flex; /* Aligns indicators in a row */
+        gap: 10px; /* Space between indicators */
+      }
+
+      .indicator {
+        width: 12px; /* Indicator width */
+        height: 12px; /* Indicator height */
+        background-color: rgba(255, 255, 255, 0.7); /* Semi-transparent white background */
+        border-radius: 50%; /* Makes indicators circular */
+        cursor: pointer; /* Indicates interactivity */
+      }
+
+      .indicator.active {
+        background-color: white; /* Highlights active indicator */
+      }
+      /* Background Dots Styling */
+      .blueDots {
+        bottom: 50px; /* Positions dots above footer */
+        object-fit: cover; /* Ensures background image covers area */
+        top: auto; /* Ensures proper placement */
+        position: fixed; /* Keeps dots fixed relative to viewport */
+        width: 100vw; /* Full viewport width */
+        height: 100vh; /* Full viewport height */
+        background-image: url('your-image-path.png'); /* Background image path */
+        background-repeat: no-repeat; /* Prevents image repetition */
+        background-size: cover; /* Ensures image covers the area */
+        z-index: -1; /* Places the dots behind other content */
+        opacity: 1.0; /* Fully visible */
+      }
+      /* Background Dots Styling */
+      .redDots {
+        bottom: 50px; /* Positions dots above footer */
+        object-fit: cover; /* Ensures background image covers area */
+        top: auto; /* Ensures proper placement */
+        position: fixed; /* Keeps dots fixed relative to viewport */
+        width: 100vw; /* Full viewport width */
+        height: 100vh; /* Full viewport height */
+        background-image: url('your-image-path.png'); /* Background image path */
+        background-repeat: no-repeat; /* Prevents image repetition */
+        background-size: cover; /* Ensures image covers the area */
+        z-index: -2; /* Places the dots behind other content */
+        opacity: 1.0; /* Fully visible */
+      }
+
+      /* Feedback Form */
+      .feedback-form-container {
+        margin-top: 40px; /* Adds space above the form */
+        margin-right: 40px; /* Adds space to the right */
+        max-width: 500px; /* Sets maximum width of the form */
+        width: 500px;/*Width of 500 px*/
+        background: white; /* White background for the form */
+        padding: 20px; /* Inner padding for form content */
+        border-radius: 15px; /* Rounds the corners */
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adds shadow for visual effect */
+      }
+
+      .feedback-form-container h1 {
+        margin-bottom: 20px; /* Space below the heading */
+        font-size: 28px; /* Font size for heading */
+        color: #4a4a4a; /* Text color */
+        text-align: left; /* Aligns heading text to the left */
+      }
+
+      .feedback-form-container form {
+        display: flex; /* Uses flexbox layout */
+        flex-direction: column; /* Stacks form fields vertically */
+        gap: 10px; /* Space between form fields */
+      }
+
+      .feedback-form-container label {
+        font-size: 14px; /* Font size for labels */
+        font-weight: 500; /* Slightly bold font */
+        text-align: left; /* Aligns labels to the left */
+      }
+
+      .feedback-form-container input,
+      .feedback-form-container textarea {
+        width: 92%; /* Sets input/textarea width */
+        padding: 12px 15px; /* Adds padding inside fields */
+        border: 1px solid #ddd; /* Light gray border */
+        border-radius: 10px; /* Rounds the corners */
+        font-size: 14px; /* Font size for input/textarea */
+        background: #f9f9f9; /* Light background color */
+      }
+
+      .feedback-form-container textarea {
+        resize: none; /* Disables resizing for textareas */
+        height: 100px; /* Sets height for textarea */
+      }
+
+      .feedback-form-container button {
+        background-color: #333; /* Button background color */
+        color: white; /* Button text color */
+        border: none; /* Removes border */
+        padding: 12px 20px; /* Inner padding */
+        border-radius: 10px; /* Rounds button corners */
+        font-size: 16px; /* Font size for button text */
+        font-weight: 600; /* Makes text bold */
+        cursor: pointer; /* Changes cursor to pointer for interaction */
+      }
+
+      /* Team Section */
+      .team-section {
+        text-align: center; /* Centers text */
+        margin: 20px 0; /* Adds vertical spacing */
+      }
+
+      .team-section h1 {
+        font-size: 24px; /* Font size for section heading */
+        margin-bottom: 20px; /* Space below the heading */
+        color: #444; /* Text color */
+      }
+
+      .team-container {
+        display: flex; /* Flexbox layout for team cards */
+        flex-wrap: wrap; /* Allows wrapping for cards */
+        justify-content: center; /* Centers cards horizontally */
+        gap: 20px; /* Space between cards */
+      }
+
+      .team-card {
+        width: 220px; /* Card width */
+        background-color: white; /* Card background color */
+        border-radius: 8px; /* Rounds card corners */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for card */
+        padding: 20px; /* Inner padding */
+        text-align: center; /* Centers text within the card */
+        transition: transform 0.3s;/*Transition hover effect*/
+      }
+      .team-card:hover {
+        transform: translateY(-5px);/* Shows where to show shadow effect*/
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);/*Shadow effect color */
+      }
+      .team-card img {
+        width: 100px; /* Width of team member image */
+        height: 100px; /* Height of team member image */
+        border-radius: 50%; /* Makes image circular */
+        object-fit: cover; /* Ensures proper fit of the image */
+        margin-bottom: 15px; /* Space below the image */
+      }
+
+      .team-card h3 {
+        font-size: 18px; /* Font size for member name */
+        margin: 5px 0; /* Adds spacing above and below */
+      }
+
+      .team-card h4 {
+        font-size: 14px; /* Font size for member title */
+        color: #777; /* Subtle text color */
+        margin-bottom: 15px; /* Space below title */
+      }
+
+      .social-links {
+        padding-left: 25px;
+        
+        align-items: center;
+        display: flex; /* Flexbox layout for social links */
+        justify-content:space-evenly; /* Distributes links evenly */
+        margin-top: 10px; /* Space above links */
+      }
+
+      .social-links a {
+        text-decoration: none; /* Removes underline */
+        padding: 8px 15px; /* Adds padding inside links */
+        border-radius: 5px; /* Rounds corners */
+        font-size: 14px; /* Font size for link text */
+        color: white; /* Link text color */
+      }
+
+      .social-links a.fb {
+        background-color: #3b5998; /* Facebook blue */
+        
+      }
+
+      .social-links a.insta {
+        background-color: #e4405f; /* Instagram pink */
+      }
+
+      .social-links a.linkedin {
+        background-color: #0077b5; /* LinkedIn blue */
+      }
+
+      .footer{
+        font-family: 'Times New Roman', Times, serif;
+      }
+
+      /* Date-picker */
+      .elem, .elem * {
+	box-sizing: border-box;
+	margin: 0 !important;	
+}
+.elem {
+	display: inline-block;
+	font-size: 0;
+	width: 33%;
+	border: 20px solid transparent;
+	border-bottom: none;
+	background: #fff;
+	padding: 10px;
+	height: auto;
+	background-clip: padding-box;
+}
+.elem > span {
+	display: block;
+	cursor: pointer;
+	height: 0;
+	padding-bottom:	70%;
+	background-size: cover;	
+	background-position: center center;
+}
+
+.nav {
+  margin-top: 50px;
+  z-index: 9999;
+  position: absolute;
+}
+
+.arrow {
+  width: 20px;
+  height: 100px;
+  background: #0066cc;
+  color: #fff;
+  font-size: 40px;
+  text-align: center;
+  margin-top: -50px;
+  line-height: 100px;
+  cursor: pointer;
+  font-weight: normal;
+  padding: 5px;
+  -moz-opacity: 0.70;
+  -khtml-opacity: 0.70;
+  opacity: 0.70;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha"(Opacity = 70 );
+ filter: progid:DXImageTransform.Microsoft.Alpha(opacity = 70);
+  filter: alpha(opacity = 70);
+}
+
+.arrow:hover { background: #cccccc; }
+
+.right { margin-left: 400px; }
+
+.left { position: relative; }
+    </style>
+
+      <script>
+          const sectionsToAlert = document.querySelectorAll(
+              'footer div:nth-child(2) a, footer div:nth-child(3) a, footer div:nth-child(4) a'
+          );
+      sectionsToAlert.forEach(link => {
+      link.addEventListener('click', event => {
+      event.preventDefault(); 
+      alert('This feature will be available soon.');
+      });
+      });
+
+      </script>
+
+      <script  src="jquery-3.7.1.min.js" ></script>
+<script type ="text/javascript" src="custom.js"></script>
+<!-- <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script> -->
+ <script src="jquery-ui.js"></script>
+ 
+ <script src="gallery/js/lc_lightbox.lite.js"></script>
+ <link rel="stylesheet" href="gallery/css/lc_lightbox.min.css">
+ <link rel="stylesheet" href="gallery/skins/dark.css">
+
+
+<script src="sliding/js/jquery.impulse.slider.js"></script> 
+
+
+      <!--for the our socials part of footer-->
+      <div>
+          <p style="color: #cb9523;">Our Socials</p>
+          <a href="https://facebook.com" target="_blank"><img src="../images/facebook.png" alt="Facebook" style="max-width: 30px; margin-right: 10px;"></a>
+          <a href="https://twitter.com" target="_blank"><img src="../images/twitter.png" alt="Twitter" style="max-width: 30px; margin-right: 10px;"></a>
+          <a href="https://instagram.com" target="_blank"><img src="../images/instagram.png" alt="Instagram" style="max-width: 30px; margin-right: 10px;"></a>
+          <a href="https://youtube.com" target="_blank"><img src="../images/youtube.png" alt="YouTube" style="max-width: 30px; margin-right: 10px;"></a>
+          <a href="https://pinterest.com" target="_blank"><img src="../images/pinterest.png" alt="Threads" style="max-width: 30px;"></a>
+      </div>
+  </footer>
+    <!-- JavaScript file link -->
+    <script src="../JavaScript/script.js"></script>
+</body>
+</html>

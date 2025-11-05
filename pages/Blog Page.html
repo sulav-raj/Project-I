@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="x-icon" href="../images/CVLogo.png">
+    <meta name="description" content="Discover insights into watch stocks, their market impact, and explore the positive and negative influences in the luxury watch industry. Read about Luminox Luxury's brand journey.">
+    <meta name="keywords" content="Watch Stocks, Market Impact, Investment, Luminox Luxury, Positive Impact, Negative Impact, Luxury Watches, Industry Analysis">
+    <meta name="author" content="Aashraya Belbase">
+    <meta name="robots" content="index, follow">
+
+    <title>ChronoVault | Blog</title>
+
+    <link rel="stylesheet" href="../CSS/styles2.css">
+    <style>
+        /*For the top body*/
+        .group-container {
+            display: flex;
+            flex-wrap: nowrap;
+            margin: 20px;
+        }
+
+        /*Right side content of the top left image*/
+        .right-content {
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .head-container p{
+            font-size: larger;
+        }
+
+        .right-content .middle-image img{
+            margin-top: 20px;
+            margin-bottom: 20px;
+            height: 60px;
+            border-radius: 8px;
+        }
+        /*space between left image and right content*/
+        .left-image img{
+            margin-right: 10px;
+            border-radius: 7px;
+            box-shadow: 2px 4px 8px black;
+        }
+
+        /*the large image covering the middle*/
+        .large-image {
+            display: flex;
+            margin: 30px; 
+            margin-top: 70px;
+            box-shadow: 4px 4px 8px 8px black;
+            position: relative;  
+
+        }
+
+        /*the offset image in the large image*/
+        .large-child {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            translate: -50%;         
+        }
+
+
+        .large-child img {
+            width: 800px;
+            max-height: 410px;
+            box-shadow: 5px 5px 8px black;
+            border-radius: 10px;
+        }
+
+        /*for the bottom left contents*/
+        .bottom-left-content {
+            display: flex;
+            margin: 0;
+            
+        }
+
+        /*managing size of images on the bottom left*/
+        .best-images {
+            width: 300px;
+            box-shadow: 2px 4px 8px black;
+            margin-top: 10px;
+        }
+
+        /*using id to manage bottom left images seperately*/
+        #bim1 {
+            height: 300px;
+            margin: 5px;
+            border-radius: 8px;
+        }
+
+        /*aligning bottom half of the page using flex*/
+        .middle-bottom {
+            display: flex;
+            flex-direction: row;
+            margin-top: 250px;
+            margin-right: 20px;
+            margin-left: 20px;
+            margin-bottom: 20px; 
+            justify-content: space-between;   
+        }
+
+        /*Designing the text in the middle bottom part of the webpage*/
+        .middle-text {
+            width: auto;
+            margin: 0%;
+            margin-left: 20px;
+            margin-right: 20px;
+            font-size: large;
+        }
+
+
+        /*Setting proper values for the image of bargraph*/
+        .statistics{
+            width: 500px;
+            height: 300px;
+            margin-top: 40px;
+            margin-left: 20px;
+        }
+
+        .table-div{
+            width: 95%;
+            margin: 15px;
+            background: white;
+            padding: 20px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .table-div h2 {
+            background: #03224b;
+            color: #cb9523;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background: #03224b;
+            color: #cb9523;
+        }
+        .positive {
+            color: green;
+            font-weight: bold;
+        }
+        .negative {
+            color: red;
+            font-weight: bold;
+        }
+        .view-more {
+            margin-top: 20px;
+            display: block;
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            text-align: center;
+            width: fit-content;
+        }
+
+        /*For the part just before footer*/
+        .pre-footer {
+            display: flex;
+            margin-top: 100px;
+            position: relative;
+        }
+
+        /*aligning the text inside the banner*/
+        .pre-foottext {
+            position: absolute;
+            top: 42%;
+            left: 60%;
+            translate: -50% -50%;
+            font-size: 50px;
+            color: black;
+        }
+
+        /*creating span and recolouring the text according to the banner background*/
+        .white-text{
+            color: white;
+        }
+
+        /*for the button that takes the user to product page*/
+        button {
+            background: #03224b;
+            color: white;
+            border: none;
+            padding: 20px;
+            font-size: 25px;
+            cursor: pointer;
+            outline: inherit;
+            border-radius: 15px;
+            box-shadow: 5px 5px 5px #000;
+        }
+        
+        /*effects when user hovers over the button*/
+        button:hover {
+            filter: brightness(120%);
+            box-shadow: 10px 10px 10px #000;
+        }
+        
+        /*effect when user clicks*/
+        button:active {
+            box-shadow: inset 2px 2px 10px #000;
+        }
+
+        /*stopping the webpage from making it horizontally scrollable*/
+        body{
+            overflow-x: hidden;
+        }
+    </style>
+    </head>
+    
+<body>
+     <!-- Header -->
+     <header class="header">
+        <div class="logo">
+            <img src="../images/CV.png" alt="Clover's logo">
+        </div>
+        <nav class="nav-links" style="font-size: 150%">
+            <a href="../mainIndex.html">Home</a>
+            <a href="./Product Page.html">Products</a>
+            <a href="./Blog Page.html">Blog</a>
+            <a href="./About Us Page.html">About Us</a>
+        </nav>
+    </header>
+
+    
+       
+    <h1 align="center"><b>HOW OUR WACTHES WILL HELP YOU ELEVATE YOUR STYLE</b></h1>
+    <!--This section contains all the content in the middle-->
+    <section>
+        <!--One huge div containing sub divs-->
+        <div class="group-container">
+
+            <!--div for top left image-->
+                <div class="left-image">
+                    <img src="../images/multiWatch.jpg" width="400px" height="350px">
+                </div>
+
+            <!--for the content on the right side of top left image-->
+            <div class="right-content">
+                <div class="head-container">
+                    <h2>Fancy and Modern</h2>
+                    <p>
+                    Each of our watches is meticulously designed to enhance your style and make a statement.
+                    Crafted with precision, our timepieces combine timeless sophistication with modern flair, making them the perfect accessory for any occasion.
+                    Whether you're dressing up for a formal event or adding a touch of luxury to your everyday attire, our watches offer the perfect balance of functionality and fashion. With a variety of designs to choose from, you're sure to find the perfect match to elevate your look and express your individuality.
+                    Wear it, and watch your style reach new heights.
+                    </p>
+                </div>
+
+                <!--Stretched image in between two text contents-->
+                <div class="middle-image">
+                    <img src="../images/middleBanner.png" width="100%" height="100px">
+                </div>
+    
+                <div class="head-container">
+                    <h2>Styling Your Watch</h2>
+                    <p>
+                        Styling your watch is about more than keeping track of time— 
+                        it's a statement of your personality and taste. Whether you're dressing for a formal event,
+                         a casual outing, or a day at the office, the right watch can elevate your look. 
+                         Pair sleek metal bands with business attire for a polished vibe or opt for a rugged leather strap for a relaxed, everyday feel. 
+                         Let your watch reflect your style and complete your outfit effortlessly
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!--Big wide image in middle-->
+        <div class="large-image">
+            <img src="../images/midBanner.png" width="100%" height="500px">
+
+            <div class="large-child">
+                <img src="../images/displayWatch.jpg">
+            </div>
+        </div>
+
+    
+    <!--Content after page-wide banner-->
+    
+    <div class="middle-bottom">
+        <div class="bottom-left-content">
+            <img class="best-images" id="bim1" src="../images/multiWatch2.jpg">
+        </div>
+
+        <!--Text content about the industry-->
+        <div class="middle-text">
+            <h3>Industry Statistics</h3>
+            <p>
+                The watch industry is thriving, with global revenues expected to exceed $50 billion this year, driven by a blend of timeless craftsmanship and cutting-edge technology. 
+                Smartwatches continue to dominate, accounting for a significant share of sales as they combine style with advanced features like health tracking and connectivity. Meanwhile, luxury mechanical watches remain a symbol of prestige, showcasing intricate movements and exceptional artistry. 
+                This fusion of tradition and innovation highlights the industry's adaptability and enduring appeal.
+            </p>
+            <h3>Positive Impacts</h3>
+            <p>
+                The watch industry contributes significantly to global economies by generating billions in revenue and creating jobs in manufacturing, retail, and marketing.
+                Many watchmakers preserve traditional craftsmanship, keeping cultural heritage alive while blending it with modern innovation.
+                The industry drives innovation, particularly in micro-engineering and material science, which benefits other sectors like healthcare and aerospace.
+            </p>
+            <h3>Negative Impacts</h3>
+            <p>
+                The production process can have negative effects, such as mining for precious metals and improper disposal of electronic components, leading to pollution.
+                Ethical issues arise from the exploitation of natural and human resources, particularly in regions where labor laws and environmental protections are lax.
+                The influx of inexpensive, mass-produced watches has led to overproduction and a decline in the perceived value of traditional craftsmanship.
+
+            </p>
+            <h3>Conclusion</h3>
+            <p>The watch industry blends tradition and innovation, contributing to the global economy while preserving craftsmanship and driving advancements. However, challenges like environmental concerns and mass production persist. Adopting ethical and sustainable practices will ensure its continued growth and appeal.
+            </p>
+        </div>
+        
+        
+        <!--Statistics-->
+        <div class="stats-image">
+            <img class="statistics" src="../images/watchBargraph.jpg">
+        </div>
+
+    </div>
+
+    <!--Stock Table-->
+    <div class="table-div">
+        <h2>Stock Exchanges</h2>
+        <table>
+            <tr>
+                <th>WATCH BRAND</th>
+                <th>OPENING PRICE</th>
+                <th>CURRENT PRICE</th>
+                <th>PRICE CHANGE</th>
+                <th>% CHANGE</th>
+            </tr>
+            <tr>
+                <td>Rolex Submariner</td>
+                <td>$12,500</td>
+                <td>$13,200</td>
+                <td class="positive">+700</td>
+                <td class="positive">+5.6%</td>
+            </tr>
+            <tr>
+                <td>Omega Speedmaster</td>
+                <td>$6,000</td>
+                <td>$5,800</td>
+                <td class="negative">-200</td>
+                <td class="negative">-3.3%</td>
+            </tr>
+            <tr>
+                <td>Tag Heuer Carrera</td>
+                <td>$4,500</td>
+                <td>$4,700</td>
+                <td class="positive">+200</td>
+                <td class="positive">+4.4%</td>
+            </tr>
+            <tr>
+                <td>Tissot PRX</td>
+                <td>$1,200</td>
+                <td>$1,150</td>
+                <td class="negative">-50</td>
+                <td class="negative">-4.2%</td>
+            </tr>
+            <tr>
+                <td>Seiko Presage</td>
+                <td>$550</td>
+                <td>$570</td>
+                <td class="positive">+20</td>
+                <td class="positive">+3.6%</td>
+            </tr>
+        </table>
+    
+        <a onclick="alert('The market is currently closed!'); return false;" class="view-more">VIEW MORE</a>
+    </div>
+    
+    
+    <!--for a button to warp to products page just before footer-->
+
+    <div class="pre-footer">
+        <img src="../images/bg.jpg" height="500px" width="100%">
+        <div class="pre-foottext">
+            <h1><b><span class="white-text"> Ready to</span> elevate your <span class="white-text"> style?</span></b></h1>
+            <a href="./Product Page.html"><button onclick="window.location.href='product.html';">Products >></button></a>
+        </div>
+    </div>
+
+            
+
+    </section>
+   
+     <!-- Footer -->
+    
+     <footer class="footer">
+        <!--for the logo part of footer-->
+        <div class="logo">
+            <img src="../images/CV.png" alt="logo">
+        </div> 
+
+        <!--for the Legal Notice part of footer-->
+        <div>
+            <p style="color: #cb9523;">Legal Notice</p><br>
+            <a href="/terms">Terms of Use</a><br>
+            <a href="/privacy">Privacy Notice</a><br>
+            <a href="/cookies">Cookies</a>
+        </div> 
+
+        <!--for the Media part of footer-->
+        <div>
+            <p style="color: #cb9523;">Media</p><br>
+            <a href="/wallpapers">Wallpapers</a><br>
+            <a href="/brochures">Brochures</a><br>
+            <a href="/guides">User Guides</a>
+        </div>
+
+        <!--for the Services part of footer-->
+        <div>
+            <p style="color: #cb9523;">Services</p><br>
+            <a href="/faq">FAQ</a><br>
+            <a href="/report">File a Report</a>
+        </div>
+        <script>
+            const sectionsToAlert = document.querySelectorAll(
+                'footer div:nth-child(2) a, footer div:nth-child(3) a, footer div:nth-child(4) a'
+            );
+        sectionsToAlert.forEach(link => {
+        link.addEventListener('click', event => {
+        event.preventDefault(); 
+        alert('This feature will be available soon.');
+        });
+        });
+
+        //for the viewmore button below stock exchange
+        function viewMore(){
+            alert("This feature will be available soon.");
+         }
+        </script>
+
+        <!--for the our socials part of footer-->
+        <div>
+            <p style="color: #cb9523;">Our Socials</p>
+            <a href="https://facebook.com" target="_blank"><img src="../images/facebook.png" alt="Facebook" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://twitter.com" target="_blank"><img src="../images/twitter.png" alt="Twitter" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://instagram.com" target="_blank"><img src="../images/instagram.png" alt="Instagram" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://youtube.com" target="_blank"><img src="../images/youtube.png" alt="YouTube" style="max-width: 30px; margin-right: 10px;"></a>
+            <a href="https://pinterest.com" target="_blank"><img src="../images/pinterest.png" alt="Threads" style="max-width: 30px;"></a>
+        </div>
+    </footer>
+    
+</body>
+</html>

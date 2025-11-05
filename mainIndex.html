@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoVault | Home</title>
+  <link rel="shortcut icon" href="./images/CVLogo.png" />
+  <link rel="stylesheet" href="./CSS/style.css"><!--To link the external CSS file-->
+  <link rel="stylesheet" href="./CSS/responsive.css">
+  <link rel="stylesheet" href="slide.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    /* For header's overall color */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:#cb9523;
+    padding: 0px 20px;
+    background-color: #03224b ;
+    height: 100px;
+}
+
+/*for the logo in header*/
+.header .logo img {
+    width: 200px;
+    height: 200px;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+/*for the links and hovering effect in navigation*/
+.header .nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    padding: 10px 20px; 
+    border-radius: 20px; 
+    transition: 0.3s ease, color 0.3s ease; 
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100%;
+}
+.header .nav-links a:hover {
+    background-color: #cb9523; 
+    color: white;
+}
+/* background color of whole page */
+body {
+    background-color: whitesmoke;
+    overflow-x: hidden; 
+    margin: 0%;
+}
+    /* for offers of valentine */
+            #banner {
+                background-image: url(./images/valentine\ theme.png); 
+                width: 100%;
+                height: 400px;
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;/*this makes background fixes so that we can have parallox scrolling effect*/
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-end; 
+                padding-right: 20px; 
+            }
+    .home-container {
+      width: 100%;
+    }
+
+    .slider-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .slider-container img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+      top: 0;
+      left: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slider-container img.active {
+      display: block;
+    }
+
+    .hero {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 40px;
+      border-radius: 15px;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    .hero span {
+      color: #cb9523;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      font-size: 1.2em;
+    }
+
+    .hero button {
+      margin-top: 20px;
+      padding: 12px 30px;
+      font-size: 1em;
+      background-color: #cb9523;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #b5831c;
+    }
+
+    .description {
+      padding: 60px 30px;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .description h1 {
+      font-size: 2.5em;
+      color: #333;
+    }
+
+    .description p {
+      margin-top: 20px;
+      font-size: 1.1em;
+      
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2em;
+      }
+
+      .hero p, .description p {
+        font-size: 1em;
+      }
+
+      .hero {
+        padding: 20px;
+      }
+      
+    }
+
+    /* for MAP API */
+    #map {
+      height: 400px;
+      width: 100%;
+      max-width: 800px;
+      margin: 20px auto;
+      display: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <img src="images/CV.png" alt="logo">
+            </div>
+            <nav class="nav-links" style="font-size: 150%">
+                <a href="./mainIndex.html">Home</a>
+                <a href="./pages/Product Page.html">Products</a>
+                <a href="./pages/Blog Page.html">Blog</a>
+                <a href="./pages/About Us Page.html">About Us</a>
+            </nav>
+        </header>
+
+  <div class="home-container">
+    <div class="slider-container">
+      <img src="./images/watch 1.jpeg" class="active" alt="Watch 1" />
+      <img src="./images/watch 2.jpeg" alt="Watch 2" />
+      <img src="./images/watch 3.jpeg" alt="Watch 3" />
+      <img src="./images/watch 4.jpeg" alt="Watch 4" />
+      <div class="hero">
+        <h1>The <span>Elegance</span> of Time on Your <span>Wrist</span></h1>
+        <p>Welcome to <span style="color: #cb9523;">ChronoVault</span> –Where timeless design meets precision engineering.</p>
+        <a href="./pages/Product Page.html"><button><strong>SHOP NOW</strong></button></a>
+      </div>
+    </div>
+    <div class="description">
+      <h1><span style="color: #cb9523;">ChronoVault</span></h1>
+      <p>
+        Each timepiece is crafted with premium materials, cutting-edge technology, and a dedication to timeless style.
+        Whether you're dressing for a business meeting or a night out, ChronoVault watches add the perfect touch.
+      </p>
+    </div>
+  </div>
+  <!--Featured products section-->
+        <div class="line-and-content">
+            <span style="font-size: 150%;">FEATURED PRODUCTS</span>
+        </div>
+
+        <section>
+            <div class="product-list">
+                <div class="product">
+                    <img src="./images/watch 1.jpeg" alt="Watch 1">
+                    <h3 class="product-title">Eterna Chronos</h3>
+                    <p><i>Timeless elegance meets modern craftsmanship.</i></p>
+                    <p>$999.99</p>
+                </div>
+                <div class="product">
+                    <img src="./images/watch 2.jpeg" alt="Watch 2">
+                    <h3 class="product-title">Velour Prestige</h3>
+                    <p><i>A fusion of sophistication and enduring style.</i></p>
+                    <p>$1,199.99</p>
+                </div>
+                <div class="product">
+                    <img src="./images/watch 3.jpeg" alt="Watch 3">
+                    <h3 class="product-title">Aurum Monarch</h3>
+                    <p><i>Majestic design with a touch of opulence.</i></p>
+                    <p>$799.99</p>
+                </div>
+                <div class="product">
+                    <img src="./images/watch 4.jpeg" alt="Watch 4">
+                    <h3 class="product-title">Celestia Prime</h3>
+                    <p><i>Precision and beauty aligned in celestial harmony.</i></p>
+                    <p>$899.99</p>
+                </div>
+            </div> <br>
+        </section>
+
+        <!-- Offers Section -->
+        <div class="line-and-content">
+            <span style="font-size: 150%;">OFFERS</span>
+        </div>
+        <section id="banner">
+            <div class="content-box">
+                <h1 style="font-size: 150%; font-family: 'valentine', sans-serif;"><span style="color: #f34545;">VALENTINE'S SPECIAL</span></h1>
+                <span style="color: azure;"><h3>GET UPTO 60% OFF</h3>
+                <h1>THIS VALENTINES, LET YOUR LOVED ONE FEEL SPECIAL <br>WITH </span><span style="color: #cb9523;">ChronoVault</span></h1>
+                <a href="#" onclick="alert('This will be available only on 14 February!'); return false;"><button>CHECK OUT</button></a>
+            </div>
+        </section>
+
+
+        <!--MORE WITH CLOVER-->
+        <div class="line-and-content">
+            <span style="font-size: 150%;">MORE WITH ChronoVault</span>
+        </div>
+        <section>
+            <div class="container-1">
+                <div class="item item-1">
+                    <img src="./images/watch-care1.webp" alt="Item 1">
+                    <div>
+                        <h2><span style="color: #cb9523; font-size: 150%;">Elevate Your Style, Perfect Your Look</span></h2>
+                        <p><span style="color: azure; font-size: 150%;">Discover the world of fancy and model watches that redefine elegance and sophistication. Dive into industry trends, insights, and their profound impact—both positive and negative.</span></p>
+                        <a href="./pages/Blog Page.html"><button>Explore Our Blog</button></a>
+                    </div>
+                </div>
+
+                <div class="item item-2">
+                    <img src="./images/white.png" alt="Item 2">
+                    <h2><span style="color: #cb9523; font-size: 120%;"> Inspirations Behind ChronoVault</span></h2>
+                    <p><span style="color: azure; font-size: 120%;">Uncover the sources of our inspiration—timeless designs, cutting-edge technology, and cultural heritage. Explore the references that shaped our vision.</span></p>
+                    <a href=""><button>View Our Research</button></a>
+                </div>
+            </div>
+
+            <div class="container-2">
+                <div class="item item-3">
+                    <img src="./images/street-map.png" alt="Item 3">
+                    <h2><span style="color: #cb9523; font-size: 150%;">Store Locator</span></h2>
+                    <p><span style="color: azure; font-size: 150%;">Find a Clover store near you and experience our collection in person.</span></p>
+                    <a href="./pages/map.html" target="_blank">
+                      <button class="btn-find">Find the Store</button>
+                    </a>
+                </div>
+                
+                <div class="item item-4">
+                    <img src="./images/watch-anatomy.webp" alt="Item 4">
+                    <div>
+                        <h2><span style="color: #cb9523; font-size: 150%;">Meet the Minds Behind ChronoVault</span></h2>
+                        <p><span style="color: azure; font-size: 150%;">Our passionate team combines expertise and creativity to bring you watches that illuminate your style. Get to know the visionaries behind the brand.</span></p>
+                        <a href="./pages/About Us Page.html"><button>Learn More About Us</button></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Our Partners Section -->
+        <div class="line-and-content">
+            <span style="font-size: 150%;">OUR PARTNERS</span>
+        </div>
+            <section class="partners-slider-section">
+  <div class="partners-slider-wrapper">
+    <div class="partners-slider" id="slides">
+  <div class="slide">
+    <img src="./images/rolex.png" alt="Rolex" />
+    <img src="./images/omega.png" alt="Omega" />
+  </div>
+  <div class="slide">
+    <img src="./images/patek.png" alt="Patek" />
+    <img src="./images/seiko.png" alt="Seiko" />
+  </div>
+  <div class="slide">
+    <img src="./images/the beatles.png" alt="The Beatles" />
+    <img src="./images/Richard Millie Logo.png" alt="Richard Millie" />
+  </div>
+</div>
+
+
+    <button class="prev" id="prev">&#10094;</button>
+    <button class="next" id="next">&#10095;</button>
+
+    <div class="indicators" id="indicators">
+      <div class="indicator active" data-index="0"></div>
+      <div class="indicator" data-index="1"></div>
+      <div class="indicator" data-index="2"></div>
+    </div>
+  </div>
+</section>
+        </section>
+        <br>
+        <br>
+
+        <!-- Footer -->
+        
+        <footer class="footer">
+            <!--for the logo part of footer-->
+            <div class="logo">
+                <img src="images/CV.png" alt="logo">
+            </div> 
+
+            <!--for the Legal Notice part of footer-->
+            <div>
+                <p style="color: #cb9523;">Legal Notice</p>
+                <a href="/terms">Terms of Use</a><br>
+                <a href="/privacy">Privacy Notice</a><br>
+                <a href="/cookies">Cookies</a>
+            </div> 
+
+            <!--for the Media part of footer-->
+            <div>
+                <p style="color: #cb9523;">Media</p>
+                <a href="/wallpapers">Wallpapers</a><br>
+                <a href="/brochures">Brochures</a><br>
+                <a href="/guides">User Guides</a>
+            </div>
+
+            <!--for the Services part of footer-->
+            <div>
+                <p style="color: #cb9523;">Services</p>
+                <a href="/faq">FAQ</a><br>
+                <a href="/report">File a Report</a>
+            </div>
+
+            <!--for the our socials part of footer-->
+            <div>
+                <p style="color: #cb9523;">Our Socials</p>
+                <a href="https://facebook.com" target="_blank"><img src="./images/facebook.png" alt="Facebook" style="max-width: 30px; margin-right: 10px;"></a>
+                <a href="https://twitter.com" target="_blank"><img src="./images/twitter.png" alt="Twitter" style="max-width: 30px; margin-right: 10px;"></a>
+                <a href="https://instagram.com" target="_blank"><img src="./images/instagram.png" alt="Instagram" style="max-width: 30px; margin-right: 10px;"></a>
+                <a href="https://youtube.com" target="_blank"><img src="./images/youtube.png" alt="YouTube" style="max-width: 30px; margin-right: 10px;"></a>
+                <a href="https://pinterest.com" target="_blank"><img src="./images/pinterest.png" alt="Threads" style="max-width: 30px;"></a>
+            </div>
+            
+            <script>
+                //internal JS to alert the user that the following things will be available soon
+                const sectionsToAlert = document.querySelectorAll('footer div:nth-child(2) a, footer div:nth-child(3) a, footer div:nth-child(4) a');
+                 sectionsToAlert.forEach(link => {link.addEventListener('click', event => {event.preventDefault();alert('This feature will be available soon.');
+                 });
+                });
+            </script>
+        </footer>
+
+
+  <script>
+    $(function () {
+      const slides = $(".slider-container img");
+      let current = 0;
+
+      setInterval(() => {
+        slides.eq(current).fadeOut(1000).removeClass("active");
+        current = (current + 1) % slides.length;
+        slides.eq(current).fadeIn(1000).addClass("active");
+      }, 2000);
+    });
+  </script>
+  <!-- JavaScript file link -->
+    <script src="slide.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,137 @@
+/* background color of whole page */
+body {
+    background-color: whitesmoke;
+    overflow-x: hidden; 
+    margin: 0%;
+}
+
+
+/* For header's overall color */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:#cb9523;
+    padding: 0px 20px;
+    background-color: #03224b ;
+    height: 100px;
+}
+
+/*for the logo in header*/
+.header .logo img {
+    width: 200px;
+    height: 200px;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+/*for the links and hovering effect in navigation*/
+.header .nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    padding: 10px 20px; 
+    border-radius: 20px; 
+    transition: 0.3s ease, color 0.3s ease; 
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100%;
+}
+.header .nav-links a:hover {
+    background-color: #cb9523; 
+    color: white;
+}
+
+
+/*font's formatting*/
+@font-face {
+    font-family: "Stylish";
+    src: url(../fonts/Celina\ Diary\ -\ Personal\ Use.otf) format('truetype');
+}
+
+@font-face {
+    font-family: "valentine";
+    src: url(../fonts/AnandaBlackPersonalUseRegular-rg9Rx.ttf) format('truetype');
+}
+
+
+/*button's formatting*/
+button{
+    font-size: 12.8px;
+    font-weight: 700;
+    outline: none;
+    border: none;
+    background-color: black;
+    color: aliceblue;
+    padding: 13px 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+button:hover{
+ background-color: gray;
+}
+
+
+
+/* for the content box and the line at both sides*/
+.line-and-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 20px 0;
+    color: #cb9523;
+}
+.line-and-content::before,
+.line-and-content::after {
+    content: '';
+    flex-grow: 1;
+    height: 3px;
+    background-color: #03224b;
+    margin: 0px;
+}
+
+.line-and-content span {
+    padding: 5px 20px;
+    font-weight: bold;
+    border: none;
+    background-color: #03224b;
+    text-align: center;
+}
+
+    /* Footer */
+
+    .footer {
+        background-color: #03224b;
+        color: #CCCCCC;
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+        height: 100 px;
+    }
+    .footer div {
+        flex: 1;
+        text-align: center;
+        border-right: 1px solid #cb9523;
+    }
+    .footer div:last-child {
+        border-right: none;
+    }
+    .footer .logo img {
+        width: 130px;
+        height: auto;
+        max-width: 100%;
+        
+    }
+    .footer a {
+        color: #CCCCCC;
+        text-decoration: none;
+    }
+    .footer a:hover {
+        text-decoration: underline;
+        color: rgb(82, 255, 246);
+    }
+    
+    
+    
+
